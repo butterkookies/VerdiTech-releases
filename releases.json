@@ -1,5 +1,17 @@
 [
     {
+        "version": "0.6.8",
+        "date": "2026-12-03",
+        "downloadUrl": "verditech_v0.6.8.apk",
+        "notes": [
+            "Added Estimated Plant Length (cm) and Estimated Number of Leaves directly inside the CA Simulation Grid, synchronized 1-to-1 with a vertical cm height ruler.",
+            "Calibrated growth predictions using a true discrete logistic S-curve aligned with Philippine DA/BPI/East-West Seed benchmarks for Tomato, Eggplant, and Siling Labuyo.",
+            "Added Growth Data Table (Weekly / Daily views) with one-tap Copy CSV for Paired Sample t-test analysis.",
+            "Added manual Season selector (Auto, Summer, Rainy, Cool-Dry) and seasonal weather atmosphere in the CA Simulator.",
+            "Upgraded CA Simulator with 60 FPS live wind sway, visible soil cross-section & roots, playback speed control (0.5x / 1.0x / 2.0x), and Hybrid / Plant / CA Grid view modes."
+        ]
+    },
+    {
         "version": "0.6.6",
         "date": "2026-07-18",
         "downloadUrl": "verditech_v0.6.6.apk",
